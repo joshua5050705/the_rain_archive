@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>雨聲販賣所 | The Rain Archive</title>
+    <meta
+      name="description"
+      content="《雨聲販賣所 The Rain Archive》電影籌資與觀眾互動網站，進入近未來台北的雨聲記憶資料庫。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Rajdhani:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scanline" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首頁">
+        <span class="brand-mark"></span>
+        <span>雨聲販賣所</span>
+      </a>
+      <nav class="site-nav" aria-label="主要導覽">
+        <a href="#funding">籌資</a>
+        <a href="#terminal">角色互動</a>
+        <a href="#budget">行銷預算</a>
+        <a href="#world">世界觀</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/rain-archive-hero.png"
+          alt="雨夜台北中，一名聲音設計師在積水旁錄下異常雨聲"
+        />
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="kicker">Near Future Taipei / Urban Sci-Fi Thriller</p>
+          <h1 id="hero-title">雨聲販賣所</h1>
+          <p class="english-title">The Rain Archive</p>
+          <p class="hero-copy">
+            如果雨水能記錄人類不敢說出口的話，那些被遺忘的聲音，究竟屬於誰？
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#funding">投入製作</a>
+            <a class="secondary-action" href="#terminal">開啟聲音檔案</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="電影概念摘要">
+          <span>Rain Memory Signal</span>
+          <strong>03:17 / Lin Yu-An</strong>
+          <p>「不要相信晴天。」</p>
+        </div>
+      </section>
+
+      <section id="funding" class="section funding-section" aria-labelledby="funding-title">
+        <div class="section-heading">
+          <p class="kicker">Crowdfunding</p>
+          <h2 id="funding-title">讓雨聲資料庫被拍成電影</h2>
+          <p>
+            本片結合都會科幻、心理懸疑與奇幻驚悚。籌資將用於前期美術、場景搭建、聲音設計、後期特效與觀眾互動行銷。
+          </p>
+        </div>
+        <div class="funding-layout">
+          <article class="funding-meter">
+            <div class="funding-topline">
+              <span>目前進度</span>
+              <strong id="fundingPercent">0%</strong>
+            </div>
+            <div class="progress-track" aria-label="籌資進度">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <div class="funding-stats">
+              <div>
+                <span>已募得</span>
+                <strong id="raisedAmount">NT$0</strong>
+              </div>
+              <div>
+                <span>目標金額</span>
+                <strong id="goalAmount">NT$0</strong>
+              </div>
+              <div>
+                <span>贊助人數</span>
+                <strong id="backerCount">0</strong>
+              </div>
+            </div>
+            <button class="support-button" type="button" id="supportButton">贊助 NT$1,200</button>
+          </article>
+
+          <div class="reward-grid" aria-label="贊助回饋">
+            <article>
+              <span>NT$800</span>
+              <h3>雨聲試聽包</h3>
+              <p>收錄前導聲音概念、導演語音筆記與數位感謝名單。</p>
+            </article>
+            <article>
+              <span>NT$1,200</span>
+              <h3>失蹤者檔案</h3>
+              <p>電子劇照、互動角色訊息拓展包與正式片尾名單。</p>
+            </article>
+            <article>
+              <span>NT$3,600</span>
+              <h3>地下販賣所通行證</h3>
+              <p>首映邀請、限量海報與聲音設計幕後工作筆記。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="terminal" class="section terminal-section" aria-labelledby="terminal-title">
+        <div class="section-heading">
+          <p class="kicker">Audience Interaction</p>
+          <h2 id="terminal-title">角色文本互動</h2>
+          <p>
+            觀眾可透過不同角色的文字訊息理解真相碎片。每一次選擇，都像在購買一段雨中的記憶。
+          </p>
+        </div>
+        <div class="terminal-shell">
+          <div class="terminal-sidebar" aria-label="角色列表">
+            <button class="character-tab active" type="button" data-character="lin">
+              <span>林澈</span>
+              <small>聲音設計師</small>
+            </button>
+            <button class="character-tab" type="button" data-character="shen">
+              <span>沈霧</span>
+              <small>販賣所經營者</small>
+            </button>
+            <button class="character-tab" type="button" data-character="zhou">
+              <span>周映白</span>
+              <small>晴域科技高層</small>
+            </button>
+            <button class="character-tab" type="button" data-character="yu">
+              <span>林雨安</span>
+              <small>失蹤聲音檔</small>
+            </button>
+          </div>
+          <div class="terminal-main">
+            <div class="terminal-status">
+              <span id="activeCharacter">LIN-CHE / ONLINE</span>
+              <span id="signalStatus">RAIN SIGNAL 71%</span>
+            </div>
+            <div id="dialogueLog" class="dialogue-log" aria-live="polite"></div>
+            <div id="choiceDock" class="choice-dock" aria-label="互動選項"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="budget" class="section budget-section" aria-labelledby="budget-title">
+        <div class="section-heading">
+          <p class="kicker">Marketing Budget</p>
+          <h2 id="budget-title">行銷預算比例</h2>
+          <p>
+            行銷策略把電影主題轉化為可參與的城市謎團，讓觀眾從預告、聲音互動到社群解謎逐步進入世界觀。
+          </p>
+        </div>
+        <div class="budget-layout">
+          <div class="budget-chart" id="budgetChart" aria-label="行銷預算圓環圖"></div>
+          <div class="budget-list" id="budgetList"></div>
+        </div>
+      </section>
+
+      <section id="world" class="section world-section" aria-labelledby="world-title">
+        <div class="section-heading">
+          <p class="kicker">Film Bible</p>
+          <h2 id="world-title">雨不只是天氣</h2>
+        </div>
+        <div class="world-grid">
+          <article>
+            <span>01</span>
+            <h3>近未來台北</h3>
+            <p>常年不正常細雨、潮濕巷弄、捷運出口與地下排水系統構成城市記憶資料庫。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>聲音即證據</h3>
+            <p>雨水吸收情緒、記憶與未說出口的話，雨聲成為敘事線索與心理壓迫來源。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>自由或遺忘</h3>
+            <p>林澈必須在妹妹最後的聲音與整座城市的自由之間做出選擇。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>雨聲販賣所 The Rain Archive</span>
+      <span>Concept Film Campaign Site</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
